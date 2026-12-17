@@ -1,0 +1,33 @@
+{
+  "numeric": [
+    "log_amount",
+    "is_refund",
+    "hour",
+    "is_night",
+    "is_weekend",
+    "is_foreign",
+    "ip_foreign",
+    "high_risk_category",
+    "small_online_amount",
+    "card_age_days",
+    "account_age_days",
+    "is_new_card",
+    "device_age_hours",
+    "is_new_device",
+    "device_card_count",
+    "transactionn_count_1h",
+    "transactionn_count_24h",
+    "amount_sum_24h",
+    "prior_small_online_24h",
+    "card_transactionn_number",
+    "amount_vs_card_avg",
+    "log_minutes_since_prev",
+    "new_merchant_for_card"
+  ],
+  "categorical": [
+    "channel",
+    "merchant_category",
+    "card_type"
+  ],
+  "label_cutoff": "2026-09-14"
+}

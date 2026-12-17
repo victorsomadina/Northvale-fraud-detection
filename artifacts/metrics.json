@@ -1,0 +1,6 @@
+{
+  "best_model": "Random forest",
+  "daily_capacity": 24,
+  "test_days": 44,
+  "extra_fraud_flagged_per_month_gbp": 10504.118181818187
+}

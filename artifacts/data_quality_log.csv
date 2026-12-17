@@ -1,0 +1,13 @@
+table,issue,rows_affected,action
+Transactions,Exact duplicate rows,1733,Dropped
+Transactions,Mixed date formats (DD/MM/YYYY and ISO with T/Z),50780,Parsed each format explicitly
+Transactions,Inconsistent channel spelling/case,12667,Mapped to 5 standard values
+Transactions,Non-standard codes in transaction_country,13779,Standardised to ISO-2 upper case
+Transactions,Non-standard codes in ip_country,4791,Standardised to ISO-2 upper case
+Transactions,Missing amount,242,Dropped (cannot score without an amount)
+Transactions,Negative amounts (refunds),2904,Kept; flagged with is_refund
+Merchant_Master,Missing merchant_category,37,Filled from MCC code
+Cardholder_Master,Missing age_band,142,Set to 'Unknown'
+Cardholder_Master,Upper-case home_region,147,Mapped to standard spelling
+Device_Log,device_status and blocked_date are post-event fields,0,Excluded (leakage)
+Fraud_Labels,"chargeback_status, fraud_reported_date are post-event fields",0,Excluded from features (leakage)
